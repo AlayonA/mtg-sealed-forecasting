@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw price data and generated outputs
+data/Prices/
+Prices/
+*.json.zip
+master_sealed_prices.csv
+buy_hold_sell.csv
+data/price_history.db
+
+# OS
+.DS_Store
+Thumbs.db
